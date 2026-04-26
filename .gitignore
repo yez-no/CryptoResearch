@@ -1,0 +1,81 @@
+# ====== SUDAH ADA SEBELUMNYA ======
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pkl
+
+# Environments and secrets
+.env
+venv/
+.venv/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# OS / temp files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local editor state
+.vscode/*
+!.vscode/extensions.json
+
+# Temporary probe/download artifacts
+data/raw/_tmp_archive_probe/
+
+# Large generated raw data
+data/raw/aggtrades/
+data/raw/ofi_*.csv
+
+# Optional plots
+results/test1_plots/
+
+# ====== TAMBAHAN UNTUK EXECUTION RESEARCH ======
+# Folder data besar dari execution research
+execution_research/data/
+
+# Artefak HMM hasil copy (sudah tidak dipakai)
+execution_research/inputs/Hmm/
+
+# Hasil backtest CSV (file besar, tidak perlu di-repo)
+execution_research/results/*.csv
+
+# Log paper trading (akan di-commit balik oleh GitHub Actions)
+# execution_research/results/paper_trades_log.csv
+
+# State file simulator
+# execution_research/results/paper_trading_state.json
+
+# Archive (hasil riset gagal)
+archive/
+
+# Diagram
+*.png
+*.svg
+*.mermaid
+
+# ====== PENGECUALIAN ======
+# Lock artifacts wajib dilacak
+!execution_research/locks/*.json
+!configs/baseline_lock/*.json
+!configs/layer2_lock/*.json
+
+# Hasil evaluasi akhir (JSON kecil) wajib dilacak
+!results/test1_results.json
+!results/test3_layer*_eval_true.json
+!results/final_research_report_*.md
+
+# Summary JSON wajib dilacak
+!execution_research/results/baseline_analysis.json
+!execution_research/results/daily_execution_summary.json
+!execution_research/mean_reversion/results/*.json
+
+# Workflow GitHub Actions wajib dilacak
+!.github/workflows/*.yml
