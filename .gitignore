@@ -46,6 +46,7 @@ execution_research/inputs/Hmm/
 
 # Hasil backtest CSV (file besar, tidak perlu di-repo)
 execution_research/results/*.csv
+!execution_research/results/paper_trades_log.csv
 
 # Log paper trading (akan di-commit balik oleh GitHub Actions)
 # execution_research/results/paper_trades_log.csv
