@@ -1,0 +1,85 @@
+{
+  "test": "Test 3 Layer 1 Evaluation",
+  "date_run_utc": "2026-04-18T10:24:05.677861+00:00",
+  "status": "PASS",
+  "baseline_source_path": "inputs\\external_baseline\\test3_baseline_hmm_ofi_bars.csv",
+  "baseline_source_type": "external",
+  "research_validity": true,
+  "inputs": {
+    "baseline_csv": "inputs\\external_baseline\\test3_baseline_hmm_ofi_bars.csv",
+    "baseline_meta": "N/A",
+    "dataset_csv": "results/test3_layer1_dataset.csv"
+  },
+  "provenance": {
+    "baseline_source_path": "inputs\\external_baseline\\test3_baseline_hmm_ofi_bars.csv",
+    "baseline_source_type": "external",
+    "research_validity": true,
+    "external_contract_report": {
+      "source_path": "inputs\\external_baseline\\test3_baseline_hmm_ofi_bars.csv",
+      "source_type": "external",
+      "ok": true,
+      "row_count": 185184,
+      "missing_or_invalid_fields": [],
+      "warnings": [],
+      "min_timestamp_utc": "2021-01-01T00:00:00+00:00",
+      "max_timestamp_utc": "2026-04-13T23:45:00+00:00"
+    }
+  },
+  "metrics": {
+    "baseline": {
+      "net_pnl": -187166.17999999906,
+      "expectancy_per_trade": -1.9273625785191957,
+      "hit_rate": 0.3339511893728761,
+      "max_drawdown_pct": 174.38404051324977,
+      "sharpe": -0.04300253763629329,
+      "n_trades": 97110,
+      "tail_loss_p95": 324.96000000000043,
+      "tail_loss_p99": 594.4359999999953
+    },
+    "candidate": {
+      "net_pnl": -99763.42999999893,
+      "expectancy_per_trade": -1.0273239625167225,
+      "hit_rate": 0.33211821645556583,
+      "max_drawdown_pct": 100.62873088653363,
+      "sharpe": -0.530548534783442,
+      "n_trades": 97110,
+      "tail_loss_p95": 182.09999999999854,
+      "tail_loss_p99": 351.5480000000004
+    },
+    "delta": {
+      "net_pnl": 87402.75000000013,
+      "expectancy_per_trade": 0.9000386160024731,
+      "hit_rate": -0.0018329729173102716,
+      "max_drawdown_pct": -73.75530962671614,
+      "sharpe": -0.4875459971471487,
+      "n_trades": 0,
+      "trade_drop_pct": 0.0
+    }
+  },
+  "split_stability": [
+    {
+      "split": "OOS_1",
+      "delta_expectancy": -0.15200186364342771,
+      "delta_maxdd": -18.16695918234343,
+      "delta_hitrate": -0.001925764870321478
+    },
+    {
+      "split": "OOS_2",
+      "delta_expectancy": 0.30532161248057593,
+      "delta_maxdd": -10.149964259313787,
+      "delta_hitrate": -0.0020415003504067886
+    },
+    {
+      "split": "OOS_3",
+      "delta_expectancy": 2.5633579462255134,
+      "delta_maxdd": -87.8535380961978,
+      "delta_hitrate": -0.0015266224257718952
+    }
+  ],
+  "gate_checks": {
+    "two_of_three_improved": true,
+    "trade_drop_ok": true,
+    "split_stability_ok": true
+  },
+  "next_action": "Proceed to Layer 2 Basis"
+}

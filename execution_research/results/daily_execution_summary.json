@@ -1,0 +1,24 @@
+{
+  "generated_at_utc": "2026-04-26T11:59:04.712643+00:00",
+  "total_bars": 185184,
+  "combined_signals": {
+    "long": 92782,
+    "short": 92254,
+    "total": 185036
+  },
+  "source_breakdown": {
+    "from_baseline": 185025,
+    "from_mean_reversion": 17800,
+    "conflicts": 8254
+  },
+  "regime_distribution": {
+    "quiet_trending": 90048,
+    "quiet_ranging": 52128,
+    "volatile_trending": 22272,
+    "volatile_choppy": 20736
+  },
+  "artifacts": {
+    "signals_csv": "C:\\Users\\azkfy\\Projects\\CryptoResearch\\execution_research\\results\\daily_execution_signals.csv",
+    "summary_json": "C:\\Users\\azkfy\\Projects\\CryptoResearch\\execution_research\\results\\daily_execution_summary.json"
+  }
+}

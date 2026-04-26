@@ -1,0 +1,44 @@
+{
+  "data": {
+    "layer2_dataset_csv": "../results/test3_layer2_dataset.csv",
+    "ofi_csv": "execution_research/data/ofi_15min_2021-01-01_2026-04-13.csv",
+    "baseline_csv": "execution_research/inputs/external_baseline/test3_baseline_hmm_ofi_bars.csv",
+    "regime_csv": "execution_research/inputs/hmm/hmm_regime_history.csv",
+    "regime_column": "regime_label"
+  },
+  "splits": {
+    "train_start": "2021-01-01T00:00:00Z",
+    "train_end": "2023-12-31T23:59:59Z",
+    "validation_start": "2024-01-01T00:00:00Z",
+    "validation_end": "2024-12-31T23:59:59Z",
+    "test_start": "2025-01-01T00:00:00Z",
+    "test_end": "2026-04-13T23:59:59Z"
+  },
+  "grid": {
+    "p_long": [0.5, 1.0, 1.5, 2.0, 2.5],
+    "p_short": [-0.5, -1.0, -1.5, -2.0, -2.5],
+    "window_bars": [96, 192, 336, 672],
+    "atr_k": [1.5, 2.0, 2.5, 3.0, 3.5],
+    "top_n_train": 5,
+    "n_jobs": 8
+},
+  "execution": {
+    "base_size": 1.0,
+    "fee_bps": 1.0,
+    "slippage_bps": 1.0,
+    "atr_window": 14,
+    "periods_per_year": 35040,
+    "entry_regimes": [],
+    "exit_regimes": ["volatile_choppy", "quiet_ranging"],
+    "use_momentum_confirmation": false,
+    "regime_multipliers": {
+      "quiet_trending": 1.0,
+      "volatile_trending": 0.75,
+      "quiet_ranging": 1.0,
+      "volatile_choppy": 1.0
+    },
+    "allow_proxy_regime_fallback": false,
+    "require_full_ofi_coverage": true,
+    "require_full_regime_coverage": true
+  }
+}

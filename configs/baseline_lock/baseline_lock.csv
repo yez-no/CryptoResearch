@@ -1,0 +1,4 @@
+baseline_id,metric_name,metric_value,source_artifact_path,locked_at_utc
+baseline_2026_04_18_real,net_pnl,-187166.18,configs/baseline_lock/baseline_bars_true.csv,2026-04-18T10:23:27.716726+00:00
+baseline_2026_04_18_real,sharpe,-0.0430025376363,configs/baseline_lock/baseline_bars_true.csv,2026-04-18T10:23:27.716726+00:00
+baseline_2026_04_18_real,max_drawdown_pct,174.384040513,configs/baseline_lock/baseline_bars_true.csv,2026-04-18T10:23:27.716726+00:00

@@ -1,0 +1,12 @@
+{
+  "lock_id": "baseline_external_2026_04_26",
+  "locked": true,
+  "artifact_path": "inputs\\external_baseline\\test3_baseline_hmm_ofi_bars.csv",
+  "artifact_sha256": "77281132c9994c33d5a1d14c5d82b0c413a4fb16377d75fa84cd147851aad7b0",
+  "locked_at_utc": "2026-04-26T11:06:44.616092+00:00",
+  "notes": "Baseline eksternal HMM+OFI bars. Digunakan sebagai sinyal entry utama dengan overlay sizing L1\u00d7L2.",
+  "metrics": {
+    "n_trades": 44905,
+    "coverage": "2021-01-01 to 2026-04-13"
+  }
+}

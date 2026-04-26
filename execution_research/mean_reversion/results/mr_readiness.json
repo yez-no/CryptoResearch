@@ -1,0 +1,10 @@
+{
+  "date_utc": "2026-04-26T11:39:07.150063+00:00",
+  "status": "READY",
+  "checks": {
+    "quiet_ranging_coverage_pct": 28.149300155520997,
+    "ofi_coverage": 185184,
+    "min_signals": true
+  },
+  "next_action": "Proceed to evaluation"
+}

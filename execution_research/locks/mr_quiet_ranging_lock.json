@@ -1,0 +1,25 @@
+{
+  "lock_id": "mean_reversion_quiet_ranging_2026_04_26",
+  "locked": true,
+  "strategy": "Mean Reversion - OFI Fade in Quiet Ranging",
+  "selected_parameters": {
+    "short_threshold": 0.8,
+    "long_threshold": 0.15,
+    "ofi_pct_window": 336,
+    "exit_bars": 8,
+    "atr_k": 2.0
+  },
+  "test_metrics": {
+    "n_bars": 11184,
+    "n_trades": 1132,
+    "equity_end": 116977.1749999999,
+    "max_drawdown_pct": 6.0007499999999565,
+    "annual_return": 0.634421445231697,
+    "sharpe": 2.261950147625551,
+    "calmar": 1057.236920771073
+  },
+  "locked_at_utc": "2026-04-26T11:45:39.849908+00:00",
+  "status": "PASS",
+  "research_validity": true,
+  "next_action": "Proceed to paper trading integration with Layer1 x Layer2 sizing"
+}

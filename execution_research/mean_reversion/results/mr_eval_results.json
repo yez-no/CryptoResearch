@@ -1,0 +1,20 @@
+{
+  "date_utc": "2026-04-26T11:44:12.550370+00:00",
+  "selected_parameters": {
+    "short_threshold": 0.8,
+    "long_threshold": 0.15,
+    "ofi_pct_window": 336,
+    "exit_bars": 8,
+    "atr_k": 2.0
+  },
+  "test_metrics": {
+    "n_bars": 11184,
+    "n_trades": 1132,
+    "equity_end": 116977.1749999999,
+    "max_drawdown_pct": 6.0007499999999565,
+    "annual_return": 0.634421445231697,
+    "sharpe": 2.261950147625551,
+    "calmar": 1057.236920771073
+  },
+  "status": "PASS"
+}

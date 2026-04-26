@@ -1,0 +1,57 @@
+{
+  "test": "Test 1 \u2014 OFI Autocorrelation",
+  "date_run": "2026-04-14T11:56:32.748970+00:00",
+  "config": {
+    "symbol": "BTCUSDT",
+    "timeframe": "15min",
+    "start_date": "2025-10-01",
+    "end_date": "2026-04-13",
+    "n_samples": 18643,
+    "n_samples_after_cleaning": 18643
+  },
+  "stationarity": {
+    "adf_stat": -74.07356315218796,
+    "pvalue": 0.0,
+    "alpha": 0.05,
+    "is_stationary": true
+  },
+  "ljung_box": {
+    "1": {
+      "statistic": 124.09542033105409,
+      "pvalue": 8.028829113571076e-29
+    },
+    "2": {
+      "statistic": 131.3727138974953,
+      "pvalue": 2.970144925473081e-29
+    },
+    "3": {
+      "statistic": 144.69147479742745,
+      "pvalue": 3.6794084264754965e-31
+    },
+    "5": {
+      "statistic": 147.25372913505717,
+      "pvalue": 5.128551323616672e-30
+    },
+    "10": {
+      "statistic": 151.3689863936458,
+      "pvalue": 1.9485515816866735e-27
+    }
+  },
+  "ofi_stats": {
+    "mean": -0.004310842923779233,
+    "std": 0.1679582771835404,
+    "min": -0.7126837914427664,
+    "max": 0.748747040793407,
+    "skewness": 0.007949941026591602
+  },
+  "verdict": "PASS",
+  "pass_criteria": {
+    "lag1_pvalue_threshold": 0.05,
+    "lag2_pvalue_threshold": 0.05,
+    "lag1_actual_pvalue": 8.028829113571076e-29,
+    "lag2_actual_pvalue": 2.970144925473081e-29,
+    "lag1_pass": true,
+    "lag2_pass": true
+  },
+  "next_action": "Proceed to Test 2"
+}

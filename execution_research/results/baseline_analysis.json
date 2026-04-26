@@ -1,0 +1,56 @@
+{
+  "generated_at_utc": "2026-04-25T15:31:56.266862+00:00",
+  "inputs": {
+    "baseline_csv": "inputs/external_baseline/test3_baseline_hmm_ofi_bars.csv",
+    "ofi_csv": "execution_research/data/ofi_15min_2021-01-01_2026-04-13.csv",
+    "hmm_csv": "execution_research/inputs/Hmm/hmm_regime_history.csv"
+  },
+  "join_method": "merge_asof_backward",
+  "rolling_window_bars": 672,
+  "row_counts": {
+    "baseline_rows": 185184,
+    "long_entries": 92779,
+    "short_entries": 92246,
+    "total_entries": 185025
+  },
+  "groups": {
+    "LONG": {
+      "entry_count": 92779,
+      "ofi_pct_rank_distribution": {
+        "mean": 68.72272743731304,
+        "median": 72.17261904761905,
+        "p25": 54.613095238095234,
+        "p75": 86.75595238095238,
+        "min": 0.1488095238095238,
+        "max": 100.0
+      },
+      "regime_distribution": {
+        "quiet_ranging": 26046,
+        "quiet_trending": 45262,
+        "volatile_choppy": 10421,
+        "volatile_trending": 11050
+      },
+      "hit_rate": 0.4765733625066017,
+      "avg_pnl_bar_per_trade": -2.227744532706744
+    },
+    "SHORT": {
+      "entry_count": 92246,
+      "ofi_pct_rank_distribution": {
+        "mean": 31.345339327459477,
+        "median": 27.976190476190478,
+        "p25": 13.392857142857142,
+        "p75": 45.68452380952381,
+        "min": 0.1488095238095238,
+        "max": 100.0
+      },
+      "regime_distribution": {
+        "quiet_ranging": 26029,
+        "quiet_trending": 44697,
+        "volatile_choppy": 10306,
+        "volatile_trending": 11214
+      },
+      "hit_rate": 0.4737224378292826,
+      "avg_pnl_bar_per_trade": 0.21162684560848052
+    }
+  }
+}

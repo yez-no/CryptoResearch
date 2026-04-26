@@ -1,0 +1,100 @@
+{
+  "test": "Test 3 Layer 2 Evaluation",
+  "date_run_utc": "2026-04-18T16:49:11.763974+00:00",
+  "status": "PASS",
+  "research_validity": true,
+  "inputs": {
+    "baseline_csv": "inputs\\external_baseline\\test3_baseline_hmm_ofi_bars.csv",
+    "layer1_eval_json": "results\\test3_layer1_eval_true.json",
+    "layer2_readiness_json": "results\\test3_layer2_readiness.json",
+    "layer2_dataset_csv": "results\\test3_layer2_dataset.csv"
+  },
+  "provenance": {
+    "baseline_source_path": "inputs\\external_baseline\\test3_baseline_hmm_ofi_bars.csv",
+    "baseline_source_type": "external",
+    "research_validity": true,
+    "external_contract_report": {
+      "source_path": "inputs\\external_baseline\\test3_baseline_hmm_ofi_bars.csv",
+      "source_type": "external",
+      "ok": true,
+      "row_count": 185184,
+      "missing_or_invalid_fields": [],
+      "warnings": [],
+      "min_timestamp_utc": "2021-01-01T00:00:00+00:00",
+      "max_timestamp_utc": "2026-04-13T23:45:00+00:00"
+    },
+    "layer1_gate_report": {
+      "pass": true,
+      "reason": "Layer1 PASS gate satisfied",
+      "status": "PASS",
+      "research_validity": true,
+      "next_action": "Proceed to Layer 2 Basis"
+    },
+    "layer2_readiness_gate_report": {
+      "pass": true,
+      "reason": "Layer2 readiness gate satisfied",
+      "status": "READY_FOR_LAYER2_EVAL",
+      "next_action": "Proceed to Layer 2 evaluation run."
+    }
+  },
+  "composition": "multiplicative",
+  "metrics": {
+    "baseline_layer1_only": {
+      "net_pnl": -99763.42999999893,
+      "expectancy_per_trade": -1.0273239625167225,
+      "hit_rate": 0.33211821645556583,
+      "max_drawdown_pct": 100.62873088653363,
+      "sharpe": -0.530548534783442,
+      "n_trades": 97110,
+      "tail_loss_p95": 182.09999999999854,
+      "tail_loss_p99": 351.5480000000004
+    },
+    "candidate_layer1_x_layer2": {
+      "net_pnl": -23312.704999999456,
+      "expectancy_per_trade": -0.2400649263721497,
+      "hit_rate": 0.33086190917516217,
+      "max_drawdown_pct": 44.0153555781277,
+      "sharpe": -0.3687595021897159,
+      "n_trades": 97110,
+      "tail_loss_p95": 116.72150000000018,
+      "tail_loss_p99": 240.81799999999853
+    },
+    "delta": {
+      "net_pnl": 76450.72499999948,
+      "expectancy_per_trade": 0.7872590361445728,
+      "hit_rate": -0.0012563072804036568,
+      "max_drawdown_pct": -56.61337530840593,
+      "sharpe": 0.16178903259372607,
+      "n_trades": 0,
+      "trade_drop_pct": 0.0
+    }
+  },
+  "split_stability": [
+    {
+      "split": "OOS_1",
+      "delta_expectancy": 0.6820531138375496,
+      "delta_maxdd": -15.025264838158703,
+      "delta_hitrate": -0.0001863643422891914
+    },
+    {
+      "split": "OOS_2",
+      "delta_expectancy": 0.37242070142295103,
+      "delta_maxdd": -14.357630034601799,
+      "delta_hitrate": -0.001096925561412554
+    },
+    {
+      "split": "OOS_3",
+      "delta_expectancy": 1.3169314889241905,
+      "delta_maxdd": -56.74525336970408,
+      "delta_hitrate": -0.0024924447767704083
+    }
+  ],
+  "gate_checks": {
+    "two_of_three_improved": true,
+    "trade_drop_ok": true,
+    "split_stability_ok": true,
+    "trade_drop_threshold_pct": 35.0,
+    "borderline_trade_drop_threshold_pct": 40.0
+  },
+  "next_action": "Proceed to Layer 3 VPIN (optional)"
+}

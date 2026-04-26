@@ -1,0 +1,21 @@
+{
+  "lock_id": "layer2_full_horizon_2026_04_19",
+  "locked": true,
+  "is_placeholder": false,
+  "readiness_status": "READY_FOR_LAYER2_EVAL",
+  "eval_status": "PASS",
+  "research_validity": true,
+  "artifact_count": 9,
+  "locked_at_utc": "2026-04-18T17:37:28.990134+00:00",
+  "lock_csv_sha256": "02e90b771dd5f0b85c1c24623e5fbaf7188be3b2daf622a24e68e990ad8a7b36",
+  "next_action": "Proceed to Layer 3 VPIN (optional)",
+  "eval_delta_snapshot": {
+    "net_pnl": 76450.72499999948,
+    "expectancy_per_trade": 0.7872590361445728,
+    "hit_rate": -0.0012563072804036568,
+    "max_drawdown_pct": -56.61337530840593,
+    "sharpe": 0.16178903259372607,
+    "trade_drop_pct": 0.0
+  },
+  "notes": "Official full-horizon Layer2 freeze after PASS (research_validity=true)."
+}

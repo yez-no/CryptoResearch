@@ -1,0 +1,10 @@
+{
+  "baseline_id": "baseline_2026_04_18_real",
+  "locked": true,
+  "is_placeholder": false,
+  "source_artifact_path": "configs/baseline_lock/baseline_bars_true.csv",
+  "source_artifact_sha256": "77281132c9994c33d5a1d14c5d82b0c413a4fb16377d75fa84cd147851aad7b0",
+  "locked_at_utc": "2026-04-18T10:23:27.716726+00:00",
+  "metrics_count": 3,
+  "notes": "real metrics from baseline_bars_true.csv"
+}
