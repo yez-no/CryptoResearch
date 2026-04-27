@@ -1,15 +1,13 @@
 {
-  "generated_at_utc": "2026-04-26T11:59:04.712643+00:00",
+  "generated_at_utc": "2026-04-27T06:45:21.834311+00:00",
   "total_bars": 185184,
   "combined_signals": {
-    "long": 92782,
-    "short": 92254,
-    "total": 185036
+    "long": 7555,
+    "short": 10245,
+    "total": 17800
   },
   "source_breakdown": {
-    "from_baseline": 185025,
-    "from_mean_reversion": 17800,
-    "conflicts": 8254
+    "from_mean_reversion": 17800
   },
   "regime_distribution": {
     "quiet_trending": 90048,

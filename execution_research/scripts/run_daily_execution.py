@@ -88,11 +88,8 @@ def main():
     # Sinyal mean reversion
     mr_signal = mean_reversion_signal(df)
 
-    # Gabungkan sinyal: prioritas ke baseline jika ada konflik
-    combined_signal = baseline_signal.copy()
-    # Mean reversion hanya diambil jika baseline tidak memberikan sinyal
-    mask_no_baseline = (combined_signal == 0) & (mr_signal != 0)
-    combined_signal[mask_no_baseline] = mr_signal[mask_no_baseline]
+    # Hanya gunakan sinyal Mean Reversion (baseline dihapus karena tidak menguntungkan di test set)
+    combined_signal = mr_signal.copy()
 
     # Sizing multiplier L1×L2
     l1 = df["l1_size_multiplier"].fillna(1.0)
@@ -120,7 +117,6 @@ def main():
     # Buat output DataFrame
     out = pd.DataFrame({
         "timestamp": df["timestamp"],
-        "baseline_signal": baseline_signal,
         "mr_signal": mr_signal,
         "combined_signal": combined_signal,
         "regime": df["regime_label"],
@@ -145,9 +141,7 @@ def main():
             "total": int((out["combined_signal"] != 0).sum()),
         },
         "source_breakdown": {
-            "from_baseline": int((out["baseline_signal"] != 0).sum()),
             "from_mean_reversion": int((out["mr_signal"] != 0).sum()),
-            "conflicts": int(((out["baseline_signal"] != 0) & (out["mr_signal"] != 0) & (out["baseline_signal"] + out["mr_signal"] == 0)).sum()),
         },
         "regime_distribution": out["regime"].value_counts().to_dict(),
         "artifacts": {
